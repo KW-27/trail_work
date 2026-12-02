@@ -1,0 +1,9 @@
+Improved model: Morgan fingerprints + RDKit descriptors + Extra Trees
+Estimator: ExtraTreesRegressor
+Number of trees: 400
+Number of input features: 2057
+max_features: sqrt
+min_samples_leaf: 2
+random_state: 42
+All feature importances are listed in model_feature_importances.csv.
+Tree feature importance is a model statistic, not a causal explanation.

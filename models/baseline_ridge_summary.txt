@@ -1,0 +1,6 @@
+Baseline model: Morgan fingerprint + Ridge regression
+Input features: 1024 Morgan fingerprint bits
+Ridge alpha: 10.0
+Intercept: 0.73772550
+Coefficients are sorted by absolute magnitude in baseline_ridge_coefficients.csv.
+Coefficients are model parameters, not standalone causal effects.

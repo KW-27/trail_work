@@ -1,0 +1,37 @@
+{
+  "seed": 42,
+  "split": "Murcko scaffold",
+  "split_sizes": {
+    "train": 3024,
+    "validation": 378,
+    "test": 378
+  },
+  "baseline": "1024-bit Morgan ECFP + Ridge",
+  "improved": "2048-bit Morgan ECFP + 9 RDKit descriptors + Extra Trees",
+  "results": {
+    "baseline_ridge": {
+      "validation": {
+        "rmse": 1.1843482404519206,
+        "mae": 0.9003696441650391,
+        "r2": 0.23504358530044556
+      },
+      "test": {
+        "rmse": 1.0917799509882955,
+        "mae": 0.8377459645271301,
+        "r2": 0.14905816316604614
+      }
+    },
+    "improved_extra_trees": {
+      "validation": {
+        "rmse": 1.0274716621278344,
+        "mae": 0.8101353450881195,
+        "r2": 0.4242717310023295
+      },
+      "test": {
+        "rmse": 0.8554178397088187,
+        "mae": 0.6733003610041002,
+        "r2": 0.477620361579037
+      }
+    }
+  }
+}
